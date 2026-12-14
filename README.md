@@ -20,7 +20,14 @@ Je conçois des applications web de bout en bout, de l'API à la mise en product
 - Chaque organisateur gère ses événements et ses contrôleurs de façon autonome
 - Paiement par mobile money (PayDunya, PayTech), billets à QR code
 
-**CRM multi-organisations** · Django/DRF, React · avec audit de sécurité applicative (isolation des données, permissions)
+**[One Way CRM](https://onewaycrm.com)** · CRM multi-organisations en production · FastAPI, React
+- Gestion des clients, prospects, projets, tâches et finances, avec isolation des données par organisation
+- Réception automatique des prospects issus des formulaires de sites tiers
+- Migration du backend de Django REST Framework vers FastAPI, et audit de sécurité applicatif mené par phases
+
+**[ChantixPro](https://chantixpro.com)** · Application PWA de pointage de chantier automatisé · Django REST Framework, React, PostgreSQL
+- Pointage des ouvriers par reconnaissance faciale
+- Application installable sur mobile, pensée pour un usage directement sur le terrain
 
 **Kaay Loc** · Plateforme SaaS de mise en relation pour la location de voitures et d'appartements
 
@@ -34,6 +41,7 @@ Je conçois des applications web de bout en bout, de l'API à la mise en product
 
 | Client | Secteur | Stack |
 | --- | --- | --- |
+| [Alpha Cons](https://alpha-cons.com) | Construction, architecture, immobilier | Django |
 | [Savannah Energy Trading](https://svntrading.com) | Énergie | Django, Bootstrap |
 | [Jabba Groupe](https://jabba-group.com) | Construction et décoration | Django, PostgreSQL |
 | [MT Media](https://mtmedia-za.com) | Médias | Django |
@@ -77,12 +85,12 @@ Je conçois des applications web de bout en bout, de l'API à la mise en product
 ## 🌱 En ce moment
 
 - J'approfondis le machine learning et le NLP : constitution de corpus réels, annotation, évaluation rigoureuse des modèles
-- Je migre une partie de mes projets de Django vers FastAPI
+- Je migre une partie de mes projets de Django vers FastAPI, à commencer par One Way CRM
 - Je prépare une poursuite d'études en master IA / data
 
 ---
 
 ## 📫 Me contacter
 
-- LinkedIn : https://www.instagram.com/one_way_groupe?dmpr=YzJ4bm5zdHhrOWJp&utm_source=qr
+- LinkedIn : https://www.linkedin.com/in/gessie-koudissa-%E2%9C%BA-3a2146224/
 - E-mail : gessiekoudissa09@gmail.com
