@@ -1,6 +1,6 @@
 # Bonjour, je suis Gessie Koudissa 👋
 
-**Développeur fullstack Python/Django & React · Machine learning appliqué (NLP)**
+**Développeur fullstack Python/FastAPI & React · Machine learning appliqué (NLP)**
 Fondateur de [One Way Groupe](https://onewaygroupe.com), agence digitale basée à Dakar, Sénégal.
 
 Je conçois des applications web de bout en bout, de l'API à la mise en production, et je me spécialise aujourd'hui en intelligence artificielle appliquée : classification de texte, modération automatique de contenus, recommandation.
