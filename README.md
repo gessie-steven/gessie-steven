@@ -16,9 +16,6 @@ Je conçois des applications web de bout en bout, de l'API à la mise en product
 - Recommandation demande ↔ freelance par similarité cosinus
 - Projet support de mon mémoire de master
 
-**Plateforme de billetterie multi-organisateurs** · Django REST, React, Tailwind
-- Chaque organisateur gère ses événements et ses contrôleurs de façon autonome
-- Paiement par mobile money (PayDunya, PayTech), billets à QR code
 
 **[One Way CRM](https://onewaycrm.com)** · CRM multi-organisations en production · FastAPI, React
 - Gestion des clients, prospects, projets, tâches et finances, avec isolation des données par organisation
@@ -29,9 +26,6 @@ Je conçois des applications web de bout en bout, de l'API à la mise en product
 - Pointage des ouvriers par reconnaissance faciale
 - Application installable sur mobile, pensée pour un usage directement sur le terrain
 
-**Kaay Loc** · Plateforme SaaS de mise en relation pour la location de voitures et d'appartements
-
-**Jobora** · Plateforme emploi, stages et étudiants pour le Congo-Brazzaville, développée en FastAPI
 
 > 🔒 La plupart de mes dépôts sont privés (projets clients et produits en cours de développement). Le code peut être présenté sur demande.
 
